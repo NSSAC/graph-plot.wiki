@@ -52,7 +52,7 @@ igraph provides an automatic layout mode as well as many of the same algorithms 
 * _python-igraph_ (Python API)
 A driver code for Lucas to use will need to be created using _python-igraph_. However, my experience with the API so far is that this will not be more work than using the graphviz CLI because we still need to tune the arguments to the CLI and choose the a good layout algorithm.
 
-**TODO**
+**TODO, 24 May 2021**
 
 - Chris needs to get ~10 graphs to Henry to generate plots for specific graph instances.
 - This might be useful in deciding one (or a few) graph layouts that are useful.  (These might have to be altered in the future, but could be a start.
