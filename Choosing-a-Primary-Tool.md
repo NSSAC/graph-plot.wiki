@@ -1,9 +1,8 @@
 # Gephi
 
 * Maintenance/Life-cycle Concerns
-Quoting an issue that I raised earlier, the gephi project and toolkit do not appear to be maintained nor does there seem to be anyone interested in reviving the project. 
+Quoting an issue that I raised earlier, the gephi project and toolkit do not appear to be maintained nor does there seem to be anyone interested in reviving the project. "@cckuhlman as you have suggested, Gephi may be a quick and easy to build a tool to convert graph files into vizualations. It is imminently do-able to mock this up in time for the net.science demo. However, we need a long term plan to ensure that the "graph-plot" feature, as I am calling this for now, does not become a broken dependency for net.science. The Gephi Toolkit does not appear to be actively maintained, and in fact, the core maintainers even suggested in 2018 that people search for alternatives."
 
-"@cckuhlman as you have suggested, Gephi may be a quick and easy to build a tool to convert graph files into vizualations. It is imminently do-able to mock this up in time for the net.science demo. However, we need a long term plan to ensure that the "graph-plot" feature, as I am calling this for now, does not become a broken dependency for net.science. The Gephi Toolkit does not appear to be actively maintained, and in fact, the core maintainers even suggested in 2018 that people search for alternatives."
 * Layout Issues
 The Gephi toolkit API that I was using was not layouting plots in an interpretable manner; this may have been an error on my part. However, I have been unable to fix the issue.
 
