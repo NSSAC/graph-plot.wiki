@@ -55,7 +55,7 @@ A driver code for Lucas to use will need to be created using _python-igraph_. Ho
 **TODO, 24 May 2021**
 
 - Chris needs to get ~10 graphs to Henry to generate plots for specific graph instances.
-- This might be useful in deciding one (or a few) graph layouts that are useful.  (These might have to be altered in the future, but could be a start.
+- This might be useful in deciding one (or a few) graph layouts that are useful.  (These might have to be altered in the future, but could be a start.)
 
 
 
