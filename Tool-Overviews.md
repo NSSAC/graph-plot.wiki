@@ -18,11 +18,38 @@ Graphviz is a distributed as a CLI although it also has a Python API and APIs fo
 * Runtime
  I had some issues with run-time on my machine, but after running on Rivanna, I determined that this was simply the low resources on my local machine.  
 
-* Input format
+* Input Format
 As far as I can tell, graphviz requires that we give provide input graphs in the _dot_ format. The _dot_ format is a markup-language specific to graphviz and would likely necessitate extra conversion on most graphs if the graph-plot is used during the meta-data extraction process.
+
+* _sfdp_ Error
+The layout algorithm recommended for larger graphs, _sfdp_, has an error in the current release installed on Rivanna. They patched it in a pull-request, but I am not sure the patch is in the current release.
 
 # igraph
 
-*
+* Input Format
+igraph is not as limited by input formats as Graphviz. Below is a list of graph reading methods [from their website](https://igraph.org/python/doc/api/nameIndex.html#R):
+* Read_DL - igraph._igraph.GraphBase.Read_DL
+* Read_Edgelist - igraph._igraph.GraphBase.Read_Edgelist
+* Read_GML - igraph._igraph.GraphBase.Read_GML
+* Read_GraphDB - igraph._igraph.GraphBase.Read_GraphDB
+* Read_GraphML - igraph._igraph.GraphBase.Read_GraphML
+* Read_GraphMLz - igraph.Graph.Read_GraphMLz
+* Read_Lgl - igraph._igraph.GraphBase.Read_Lgl
+* Read_Ncol - igraph._igraph.GraphBase.Read_Ncol
+* Read_Pajek - igraph._igraph.GraphBase.Read_Pajek
+* Read_Pickle - igraph.Graph.Read_Pickle
+* Read_Picklez - igraph.Graph.Read_Picklez
+* Read_Picklez 0 - igraph.Graph.Read_Picklez 0
+
+If this will be used in metadata extraction, being able to accept TTables would be highly beneficial. _Ipso facto_, I tested igraph on un-attributed edgelist (=snap TTables), and it worked. 
+
+* Runtime 
+About the same as graphviz. Note that it worked on my low resource local machine whereas graphviz did not. 
+
+* Layout
+igraph provides an automatic layout mode as well as many of the same algorithms as graphviz. 
+
+* _python-igraph_ (Python API)
+A driver code for Lucas to use will need to be created using _python-igraph_. However, my experience with the API so far is that this will not be more work than using the graphviz CLI because we still need to tune the arguments to the CLI and choose the a good layout algorithm.
 
 
