@@ -1,7 +1,8 @@
 Welcome to the graph-plot wiki!
 
-# Tool Choice
-Based on the tool overview page, I recommend that we move forward with igraph for the demo.
+# Tool Observations
+
+Please the following [document](https://docs.google.com/document/d/1cO8gVrZcLKV2le0PA7YmsMvGddArZegLIc2vz681EW4/edit?usp=sharing).
 
 
 # New Feature Requests (from @ss-ravi,@cckuhlman )
